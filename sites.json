@@ -1,0 +1,3273 @@
+{
+  "updatedAt": "2026-12-18",
+  "source": "https://chinesehot.today/directory",
+  "api": "https://chinesehot.today/api/v1/directory",
+  "mcp": "https://chinesehot.today/api/mcp",
+  "total": 132,
+  "categories": [
+    {
+      "key": "official-exams",
+      "name": {
+        "zh": "官方考试与留学",
+        "en": "Official Exams & Study in China"
+      },
+      "blurb": {
+        "zh": "HSK / TOCFL 官方报名、权威大纲查询、国家级免费平台与来华留学奖学金",
+        "en": "Official HSK/TOCFL portals, syllabus explorers, national platforms & China scholarships"
+      },
+      "guide": {
+        "zh": "报名与查分认准汉考国际（chinesetest.cn）和华测会官网，查新版词汇与汉字范围用 HSK 3.0 大纲探索器，申奖学金优先看 CSC 与语合中心。",
+        "en": "Register and check official scores on CTI (chinesetest.cn) or TOCFL; verify HSK 3.0 nine-level wordlists via the Syllabus Explorer and scholarship deadlines on CSC."
+      },
+      "url": "https://chinesehot.today/directory/official-exams",
+      "count": 15
+    },
+    {
+      "key": "hsk-prep",
+      "name": {
+        "zh": "HSK 备考与模考",
+        "en": "HSK Prep & Mock Tests"
+      },
+      "blurb": {
+        "zh": "HSK 1–9 分级刷题、全真机考模拟、词表工具与考前诊断",
+        "en": "HSK 1–9 mock exams, SRS wordlists, practice tests and score diagnostics"
+      },
+      "guide": {
+        "zh": "先做一套对应级别的免费模考摸底，再结合 SRS 词表和高频真题补短板；注意区分旧版 HSK 1–6 与新版 HSK 3.0 三等九级题型。",
+        "en": "Start with a free mock test at your target level to spot weak sections, then pair SRS vocabulary drills with timed practice. Check whether each tool targets legacy HSK 1–6 or HSK 3.0."
+      },
+      "url": "https://chinesehot.today/directory/hsk-prep",
+      "count": 11
+    },
+    {
+      "key": "dictionaries",
+      "name": {
+        "zh": "词典与汉字字源",
+        "en": "Dictionaries & Hanzi Etymology"
+      },
+      "blurb": {
+        "zh": "离线/在线查词、OCR 识别、甲骨文与构形字源、笔顺动画",
+        "en": "Chinese dictionaries, OCR lookup, character etymology, radicals and stroke animations"
+      },
+      "guide": {
+        "zh": "日常查词首选 Pleco（移动端）或 MDBG / 汉典（网页端）；记不住字形时搭配字源构形站看部件来源，练写字再看笔顺动画。",
+        "en": "Use Pleco (mobile) or MDBG/ZDIC (web) for daily lookups. Pair them with a character-etymology tool to learn component origins and stroke-order references for handwriting."
+      },
+      "url": "https://chinesehot.today/directory/dictionaries",
+      "count": 15
+    },
+    {
+      "key": "reading-listening",
+      "name": {
+        "zh": "分级阅读与影音精听",
+        "en": "Graded Reading & Immersion"
+      },
+      "blurb": {
+        "zh": "按 HSK 分级的故事/新闻精读、双语互动字幕与真实语料精听",
+        "en": "Leveled Mandarin stories, news readers, dual subtitles and comprehensible input"
+      },
+      "guide": {
+        "zh": "选材坚持“能看懂 90%–95% 生词”原则：初级从分级故事和慢速播客起步，进阶再切入新闻精读与真实影音双语字幕。",
+        "en": "Aim for 90–95% known vocabulary: start with leveled stories and slow podcasts at beginner levels, then move up to news readers and dual-subtitle native video."
+      },
+      "url": "https://chinesehot.today/directory/reading-listening",
+      "count": 18
+    },
+    {
+      "key": "courses-apps",
+      "name": {
+        "zh": "体系课与自学应用",
+        "en": "Courses & Self-Study Apps"
+      },
+      "blurb": {
+        "zh": "从零基础到高阶的结构化视频课、游戏化闯关与应用生态",
+        "en": "Structured courses, gamified Mandarin apps and full-stack self-study platforms"
+      },
+      "guide": {
+        "zh": "零基础建议先选一门体系课搭好声调和基础句型框架，再搭 1 个轻量打卡 App 维持输入频率；无需同时开太多付费订阅。",
+        "en": "Beginners get the fastest progress from one structured course for tones and core grammar plus one lightweight habit app. Avoid stacking multiple paid subscriptions at once."
+      },
+      "url": "https://chinesehot.today/directory/courses-apps",
+      "count": 23
+    },
+    {
+      "key": "tutors-kids",
+      "name": {
+        "zh": "外教 1v1 与少儿中文",
+        "en": "1-on-1 Tutors & Kids Programs"
+      },
+      "blurb": {
+        "zh": "真人中文外教平台、沉浸式汉语学校与海外少儿中文品牌",
+        "en": "Live 1-on-1 Chinese tutors, immersion schools and youth Mandarin programs"
+      },
+      "guide": {
+        "zh": "成人练口语优先看按课次付费的外教平台并先试听 1–2 位老师；少儿和华裔家庭优先选带互动绘本和固定教师机制的青少儿品牌。",
+        "en": "For adult speaking practice, book trial lessons on pay-as-you-go tutoring marketplaces. For children and heritage learners, prioritize structured youth programs with consistent teachers."
+      },
+      "url": "https://chinesehot.today/directory/tutors-kids",
+      "count": 10
+    },
+    {
+      "key": "grammar-guides",
+      "name": {
+        "zh": "语法、拼音与学习方法",
+        "en": "Grammar, Pinyin & Study Methods"
+      },
+      "blurb": {
+        "zh": "权威语法百科、互动拼音声调表、发音模拟与高口碑方法论博客",
+        "en": "Grammar wikis, interactive pinyin charts, phonetics tools and study methodology blogs"
+      },
+      "guide": {
+        "zh": "拼音与声调放在第一周集中攻克；语法不必死背规则，遇到不会的句式直接查语法百科例句并跟读内化。",
+        "en": "Master pinyin and tone pairs early with interactive audio charts. Treat grammar wikis as on-demand references—look up patterns as you encounter them in reading or listening."
+      },
+      "url": "https://chinesehot.today/directory/grammar-guides",
+      "count": 14
+    },
+    {
+      "key": "culture-media",
+      "name": {
+        "zh": "当代文化与双语媒体",
+        "en": "Culture, Slang & Media"
+      },
+      "blurb": {
+        "zh": "读懂今日中国语言演变、网络热词、社会文化与方言故事",
+        "en": "Contemporary Chinese buzzwords, language shifts, youth culture and society reporting"
+      },
+      "guide": {
+        "zh": "适合中高级学习者跳出课本语境，每周精读 1–2 篇双语特稿或热词拆解，顺带积累地道表达与社会背景。",
+        "en": "Ideal for intermediate and advanced learners moving beyond textbook Chinese. Read one or two bilingual features each week to build cultural context and natural phrasing."
+      },
+      "url": "https://chinesehot.today/directory/culture-media",
+      "count": 5
+    },
+    {
+      "key": "academic-corpora",
+      "name": {
+        "zh": "高校教研与语料数据集",
+        "en": "Academic, Teaching & Corpora"
+      },
+      "blurb": {
+        "zh": "名校汉语教研库、大规模中文语料检索、NLP 演示与开源 HSK 数据集",
+        "en": "University pedagogy portals, large Chinese corpora, NLP demos and open HSK datasets"
+      },
+      "guide": {
+        "zh": "查真实搭配与词频用大型平衡语料库（如北语 BCC）；开发学习工具或做研究分析可直接使用开源词表与可读性数据集。",
+        "en": "Use large balanced corpora (such as BLCU's BCC) to verify natural collocations and frequency. Developers and researchers can build directly on the listed open HSK datasets."
+      },
+      "url": "https://chinesehot.today/directory/academic-corpora",
+      "count": 14
+    },
+    {
+      "key": "regional-vn",
+      "name": {
+        "zh": "越南与东南亚学习资源",
+        "en": "Vietnam & Southeast Asia"
+      },
+      "blurb": {
+        "zh": "面向越南语学习者的中文培训机构、本土教材与来华留学门户",
+        "en": "Vietnamese-interface Mandarin schools, textbooks, AI test prep and study-in-China guides"
+      },
+      "guide": {
+        "zh": "优先挑选提供母语（越南语）讲解与本地化 HSK 考点的站台，搭配汉考国际官网和通用词典工具一起备考。",
+        "en": "Combine local Vietnamese-language HSK prep sites and textbooks with official CTI exam portals and core dictionary apps for the smoothest study path."
+      },
+      "url": "https://chinesehot.today/directory/regional-vn",
+      "count": 7
+    }
+  ],
+  "sites": [
+    {
+      "id": "chinesetest",
+      "name": "汉考国际 HSK 官网",
+      "nameEn": "CTI / HSK Official (chinesetest.cn)",
+      "url": "https://www.chinesetest.cn/",
+      "domain": "chinesetest.cn",
+      "category": "official-exams",
+      "summary": {
+        "zh": "汉考国际 HSK / HSKK / YCT / BCT 官方报名、成绩查询、考试日历与考纲主站。",
+        "en": "Official portal for HSK, HSKK, YCT and BCT registration, schedules, syllabi and score reports."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "HSK 3.0",
+        "Official",
+        "Exam"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "hskmock",
+      "name": "HSK Mock 官方模考",
+      "nameEn": "HSK Mock (Official)",
+      "url": "https://www.hskmock.com/",
+      "domain": "hskmock.com",
+      "category": "official-exams",
+      "summary": {
+        "zh": "汉考国际官方在线模考 Web 站，已上线新版 HSK 1–6 与 7–9 级仿真模拟题。",
+        "en": "Official online HSK practice test platform by CTI covering HSK 1–6 and 7–9."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "HSK 3.0",
+        "Official",
+        "Mock"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "wanli-syllabus",
+      "name": "HSK 3.0 大纲探索器",
+      "nameEn": "HSK 3.0 Syllabus Explorer",
+      "url": "https://syllabus.wanlihsk.com/",
+      "domain": "syllabus.wanlihsk.com",
+      "category": "official-exams",
+      "summary": {
+        "zh": "在线交互式 HSK 3.0 三等九级词汇、汉字与语法大纲速查站，支持多语对照。",
+        "en": "Interactive online explorer for the HSK 3.0 nine-level vocabulary, hanzi and grammar syllabus."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "HSK 3.0",
+        "Syllabus",
+        "Web"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "clec-chinese",
+      "name": "中外语言交流合作中心",
+      "nameEn": "CLEC (chinese.cn)",
+      "url": "https://www.chinese.cn/page/#/pcpage/mainpage",
+      "domain": "chinese.cn",
+      "category": "official-exams",
+      "summary": {
+        "zh": "语合中心官方网站，发布国际中文教育政策、国际中文教师奖学金与全球项目公告。",
+        "en": "Center for Language Education and Cooperation official site for scholarships, standards and programs."
+      },
+      "cost": "free",
+      "levels": [
+        "all",
+        "teachers"
+      ],
+      "tags": [
+        "Official",
+        "Policy",
+        "Scholarships"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "chineseplus",
+      "name": "中文联盟",
+      "nameEn": "ChinesePlus",
+      "url": "https://www.chineseplus.net/",
+      "domain": "chineseplus.net",
+      "category": "official-exams",
+      "summary": {
+        "zh": "国际中文慕课、数字教材、考试资源与 AI 智慧教研生态平台。",
+        "en": "Global Chinese MOOC, exam prep and digital teaching ecosystem backed by CLEC."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all",
+        "teachers"
+      ],
+      "tags": [
+        "Official",
+        "MOOC",
+        "AI"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "chinese-learning-cn",
+      "name": "全球中文学习平台",
+      "nameEn": "Global Chinese Learning Platform",
+      "url": "https://www.chinese-learning.cn/#/web",
+      "domain": "chinese-learning.cn",
+      "category": "official-exams",
+      "summary": {
+        "zh": "官方公益性多语种中文听说读写平台，内置智能语音评测与分级微课。",
+        "en": "Free official multilingual Mandarin learning platform with speech evaluation and leveled lessons."
+      },
+      "cost": "free",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Official",
+        "Free",
+        "Speech"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "tocfl",
+      "name": "TOCFL 华语文能力测验",
+      "nameEn": "TOCFL Official (Taiwan)",
+      "url": "https://tocfl.edu.tw/tocfl/",
+      "domain": "tocfl.edu.tw",
+      "category": "official-exams",
+      "summary": {
+        "zh": "台湾地区华语文能力测验官网，提供繁体/简体大纲、词表与历年样题下载。",
+        "en": "Official Test of Chinese as a Foreign Language portal with Traditional/Simplified syllabi and sample tests."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "TOCFL",
+        "Official",
+        "Traditional"
+      ],
+      "liveFeed": true,
+      "featured": true
+    },
+    {
+      "id": "actfl",
+      "name": "ACTFL 美国外语教学委员会",
+      "nameEn": "ACTFL (Proficiency Guidelines)",
+      "url": "https://www.actfl.org/",
+      "domain": "actfl.org",
+      "category": "official-exams",
+      "summary": {
+        "zh": "国际权威外语能力分级标准制定机构，发布 ACTFL 中文能力指南、OPI 口语评测与教研报告。",
+        "en": "Authoritative language standards body publishing ACTFL Proficiency Guidelines, OPI benchmarks and research."
+      },
+      "cost": "free",
+      "levels": [
+        "advanced",
+        "teachers"
+      ],
+      "tags": [
+        "Standards",
+        "Official",
+        "OPI"
+      ],
+      "liveFeed": true,
+      "featured": true
+    },
+    {
+      "id": "ap-chinese",
+      "name": "College Board AP 中文",
+      "nameEn": "AP Chinese (College Board)",
+      "url": "https://apstudents.collegeboard.org/courses/ap-chinese-language-and-culture",
+      "domain": "collegeboard.org",
+      "category": "official-exams",
+      "summary": {
+        "zh": "美国大学理事会 AP 中文语言与文化课程及考试官网，提供官方大纲、样题与评分细则。",
+        "en": "Official College Board portal for AP Chinese Language and Culture exam guidelines, past questions and scoring."
+      },
+      "cost": "free",
+      "levels": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "AP Chinese",
+        "Official",
+        "Exam"
+      ],
+      "liveFeed": true,
+      "featured": false
+    },
+    {
+      "id": "csmartedu",
+      "name": "国家智慧教育国际版",
+      "nameEn": "Smart Education of China (Global)",
+      "url": "https://csmartedu.cn/",
+      "domain": "csmartedu.cn",
+      "category": "official-exams",
+      "summary": {
+        "zh": "中国教育部国际版公开课与数字教材平台，涵盖高校中文与专业课资源。",
+        "en": "Ministry of Education global open courseware and digital textbook platform."
+      },
+      "cost": "free",
+      "levels": [
+        "intermediate",
+        "advanced",
+        "teachers"
+      ],
+      "tags": [
+        "Official",
+        "Courses"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "china-language",
+      "name": "中国语言文字网",
+      "nameEn": "China Language & Script Portal",
+      "url": "http://www.china-language.edu.cn/#/index",
+      "domain": "china-language.edu.cn",
+      "category": "official-exams",
+      "summary": {
+        "zh": "国家语委语言文字规范、通用规范汉字表与普通话水平测试标准发布平台。",
+        "en": "State Language Commission portal for official character standards and Putonghua policy."
+      },
+      "cost": "free",
+      "levels": [
+        "advanced",
+        "teachers"
+      ],
+      "tags": [
+        "Official",
+        "Standards"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "campuschina",
+      "name": "留学中国",
+      "nameEn": "Campus China (CSC)",
+      "url": "https://www.campuschina.org/zh/index.html",
+      "domain": "campuschina.org",
+      "category": "official-exams",
+      "summary": {
+        "zh": "教育部来华留学官方门户，查询中国高校中文授课项目与中国政府奖学金。",
+        "en": "Official portal for Chinese Government Scholarships (CSC) and Chinese university admissions."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Scholarships",
+        "Study in China"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "csc-edu",
+      "name": "国家留学网 CSC",
+      "nameEn": "China Scholarship Council",
+      "url": "https://www.csc.edu.cn/",
+      "domain": "csc.edu.cn",
+      "category": "official-exams",
+      "summary": {
+        "zh": "国家留学基金委官方网站，发布最新来华与中外联合奖学金项目公告。",
+        "en": "Official announcements and guidelines from the China Scholarship Council."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Scholarships",
+        "Official"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "chinaculture-course",
+      "name": "中国旅游中文课",
+      "nameEn": "China Culture Tourism Chinese",
+      "url": "https://course.chinaculture.org/Chinese",
+      "domain": "course.chinaculture.org",
+      "category": "official-exams",
+      "summary": {
+        "zh": "官方文化旅游主题对外汉语免费在线课程，适合旅行与实用场景入门。",
+        "en": "Free official cultural and travel-oriented Mandarin online courses."
+      },
+      "cost": "free",
+      "levels": [
+        "beginner"
+      ],
+      "tags": [
+        "Travel",
+        "Culture",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "chineseplus-ai",
+      "name": "中文联盟 AI 教研台",
+      "nameEn": "ChinesePlus AI Platform",
+      "url": "https://ai.chineseplus.net/",
+      "domain": "ai.chineseplus.net",
+      "category": "official-exams",
+      "summary": {
+        "zh": "语合中心中文联盟官方 AI 教学与学习工作台，面向国际中文师生提供智能备课与学习支持。",
+        "en": "Official CLEC ChinesePlus AI workspace offering smart teaching and study tools for Mandarin learners and educators."
+      },
+      "cost": "free",
+      "levels": [
+        "all",
+        "teachers"
+      ],
+      "tags": [
+        "官方",
+        "AI",
+        "教研"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "hsk-lord",
+      "name": "HSK Lord",
+      "nameEn": null,
+      "url": "https://hsklord.com/",
+      "domain": "hsklord.com",
+      "category": "hsk-prep",
+      "summary": {
+        "zh": "HSK 1–9（2.0/3.0）与 AP 中文 SRS 闪卡背词站，含定级测、语法指南与 HSK 3.0 备考博客。",
+        "en": "HSK 1–9 (2.0 & 3.0) and AP Chinese SRS flashcards, placement tests and active exam guides."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "HSK 3.0",
+        "SRS",
+        "Web & App"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "supertest-hskonline",
+      "name": "SuperTest (HSK Online)",
+      "nameEn": null,
+      "url": "https://www.hskonline.com/",
+      "domain": "hskonline.com",
+      "category": "hsk-prep",
+      "summary": {
+        "zh": "全球主流 HSK 垂直备考平台，支持分项刷题、真题模考与 AI 薄弱点评估。",
+        "en": "Widely used HSK test-prep web and mobile app with section drills and full mock exams."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "HSK",
+        "Mock",
+        "App"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "migii-hsk",
+      "name": "Migii HSK",
+      "nameEn": null,
+      "url": "https://hsk.migii.net/",
+      "domain": "hsk.migii.net",
+      "category": "hsk-prep",
+      "summary": {
+        "zh": "高口碑全球 HSK 刷题模考产品，含个性化考前路线图、模拟评分与多语种界面。",
+        "en": "Popular HSK mock test and study-roadmap platform with diagnostic scoring and multilingual UI."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "HSK",
+        "Mock",
+        "App"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "hack-chinese",
+      "name": "Hack Chinese",
+      "nameEn": null,
+      "url": "https://www.hackchinese.com/",
+      "domain": "hackchinese.com",
+      "category": "hsk-prep",
+      "summary": {
+        "zh": "纯 Web 端高口碑中文词汇 SRS 复习工具，内置汉字热力矩阵与 HSK 3.0 / 教材同步词表。",
+        "en": "Focused web SRS vocabulary trainer with character heatmaps and HSK 3.0 + textbook lists."
+      },
+      "cost": "paid",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "HSK 3.0",
+        "SRS",
+        "Vocab"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "purple-culture",
+      "name": "Purple Culture",
+      "nameEn": null,
+      "url": "https://www.purpleculture.net/",
+      "domain": "purpleculture.net",
+      "category": "hsk-prep",
+      "summary": {
+        "zh": "老牌中文学习工具门户，提供文本 HSK 难度分析、拼音标注、田字格字帖生成与模拟题。",
+        "en": "Comprehensive Mandarin toolkit: HSK text analyzer, pinyin annotator, worksheets and practice tests."
+      },
+      "cost": "free",
+      "levels": [
+        "all",
+        "teachers"
+      ],
+      "tags": [
+        "HSK",
+        "Tools",
+        "Worksheets"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "hsk-reading",
+      "name": "HSK Reading",
+      "nameEn": null,
+      "url": "https://hskreading.com/",
+      "domain": "hskreading.com",
+      "category": "hsk-prep",
+      "summary": {
+        "zh": "免费纯 Web HSK 1–6 分级阅读理解文章与配套理解测验，支持拼音和译文切换。",
+        "en": "Free web-based HSK 1–6 graded reading passages with toggles for pinyin, translation and quizzes."
+      },
+      "cost": "free",
+      "levels": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "HSK",
+        "Reading",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "hsktest-io",
+      "name": "HSKTest.io",
+      "nameEn": null,
+      "url": "https://hsktest.io/",
+      "domain": "hsktest.io",
+      "category": "hsk-prep",
+      "summary": {
+        "zh": "支持 HSK 1–9 分项刷题、全真计时模考与朗读跟练的纯 Web 备考站。",
+        "en": "Web-first HSK 1–9 practice platform with timed mock exams and section drills."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "HSK 3.0",
+        "Mock",
+        "Web"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "hsk-academy",
+      "name": "HSK Academy",
+      "nameEn": null,
+      "url": "https://www.hsk.academy/",
+      "domain": "hsk.academy",
+      "category": "hsk-prep",
+      "summary": {
+        "zh": "清爽免费的纯 Web HSK 词表、汉字查询、发音与基础刷题站。",
+        "en": "Clean, free web reference for HSK vocabulary lists, character breakdowns and audio."
+      },
+      "cost": "free",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "HSK",
+        "Vocab",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "yiyan-hsk",
+      "name": "一言 HSK",
+      "nameEn": "Yiyan HSK",
+      "url": "https://yiyan.dachengoffer.com/web-hsk-www/",
+      "domain": "yiyan.dachengoffer.com",
+      "category": "hsk-prep",
+      "summary": {
+        "zh": "中文界面 HSK 备考题库与在线刷题练习平台。",
+        "en": "Online HSK exam preparation and question-bank practice platform."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "HSK",
+        "Practice"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "typingmandarin",
+      "name": "TypingMandarin",
+      "nameEn": "TypingMandarin",
+      "url": "https://typingmandarin.com/",
+      "domain": "typingmandarin.com",
+      "category": "hsk-prep",
+      "summary": {
+        "zh": "结合拼音打字拼写与 HSK 分级闯关的独立中文学习站，通过高频输出强化汉字与词组记忆。",
+        "en": "Independent Mandarin learning site combining pinyin typing drills and HSK-leveled challenges to build active recall."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "HSK",
+        "拼音打字",
+        "独立产品"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "laoshi",
+      "name": "Laoshi",
+      "nameEn": "Laoshi",
+      "url": "https://laoshi.io/",
+      "domain": "laoshi.io",
+      "category": "hsk-prep",
+      "summary": {
+        "zh": "专注中文词汇记忆与手写练习的 HSK 闪卡应用，内置按大纲整理的词库与间隔重复复习。",
+        "en": "HSK-aligned Chinese flashcard and handwriting app with structured wordlists and spaced-repetition review."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "HSK",
+        "闪卡",
+        "SRS"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "pleco",
+      "name": "Pleco",
+      "nameEn": null,
+      "url": "https://www.pleco.com/",
+      "domain": "pleco.com",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "全球中文学习者装机率第一的移动端离线词典，支持手写查字、摄像头 OCR、文档阅读与闪卡。",
+        "en": "The essential mobile Chinese dictionary with offline lookup, live OCR, document reader and flashcards."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Dictionary",
+        "OCR",
+        "iOS & Android"
+      ],
+      "liveFeed": true,
+      "featured": true
+    },
+    {
+      "id": "mdbg",
+      "name": "MDBG Chinese Dictionary",
+      "nameEn": null,
+      "url": "https://www.mdbg.net/chinese/dictionary",
+      "domain": "mdbg.net",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "全球自然搜索流量领先的在线免费中英词典（CC-CEDICT），支持整句分词、笔顺与 HSK 标注。",
+        "en": "Classic free web Chinese-English dictionary with sentence segmentation, stroke animations and HSK tags."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Dictionary",
+        "Free",
+        "Web"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "zdic",
+      "name": "汉典 Zdic",
+      "nameEn": "Zdic (汉典)",
+      "url": "https://www.zdic.net/",
+      "domain": "zdic.net",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "权威中文单字与词组检索站，整合基本释义、说文解字、康熙字典、笔顺与方言读音。",
+        "en": "Authoritative Chinese character & word encyclopedia covering modern meanings, Kangxi, Shuowen and strokes."
+      },
+      "cost": "free",
+      "levels": [
+        "intermediate",
+        "advanced",
+        "teachers"
+      ],
+      "tags": [
+        "Dictionary",
+        "Etymology",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "zi-tools",
+      "name": "字统网 zi.tools",
+      "nameEn": "zi.tools (字统网)",
+      "url": "https://zi.tools/",
+      "domain": "zi.tools",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "极客级汉字字源、古文字形体演变、部件拆解与历史音韵检索神器。",
+        "en": "Deep hanzi glyph, paleography, component decomposition and historical phonology reference."
+      },
+      "cost": "free",
+      "levels": [
+        "intermediate",
+        "advanced",
+        "teachers"
+      ],
+      "tags": [
+        "Hanzi",
+        "Etymology",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "skritter",
+      "name": "Skritter",
+      "nameEn": null,
+      "url": "https://skritter.com/",
+      "domain": "skritter.com",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "专为汉字手写、笔顺纠错与间隔重复记忆打造的应用，并持续发布 HSK 3.0 手写备考文章。",
+        "en": "Leading app for active Chinese character handwriting, stroke feedback and SRS, with an active HSK blog."
+      },
+      "cost": "paid",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Hanzi",
+        "Handwriting",
+        "SRS"
+      ],
+      "liveFeed": true,
+      "featured": true
+    },
+    {
+      "id": "outlier-linguistics",
+      "name": "Outlier Linguistics",
+      "nameEn": null,
+      "url": "https://www.outlier-linguistics.com/",
+      "domain": "outlier-linguistics.com",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "汉字字源与构形理据领域的标杆词典（可接入 Pleco）与古文字学体系课。",
+        "en": "Research-backed Chinese character etymology dictionary (Pleco add-on) and hanzi mastery courses."
+      },
+      "cost": "paid",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Hanzi",
+        "Etymology",
+        "Pleco"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "dong-chinese",
+      "name": "Dong Chinese",
+      "nameEn": null,
+      "url": "https://www.dong-chinese.com/",
+      "domain": "dong-chinese.com",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "融合汉字构形拆解、字频统计、真实短视频语料与互动词卡的综合 Web 学习站。",
+        "en": "Web platform blending character etymology breakdowns, real video immersion and smart flashcards."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Hanzi",
+        "Etymology",
+        "Video"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "hanzicraft",
+      "name": "HanziCraft",
+      "nameEn": null,
+      "url": "https://hanzicraft.com/",
+      "domain": "hanzicraft.com",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "快速拆解汉字偏旁部件、查看字频排名与高频构词网络的轻量工具站。",
+        "en": "Fast hanzi decomposition tool showing radicals, phonetic components, frequency and common compounds."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Hanzi",
+        "Radicals",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "yellowbridge",
+      "name": "YellowBridge",
+      "nameEn": null,
+      "url": "https://www.yellowbridge.com/",
+      "domain": "yellowbridge.com",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "老牌汉字词源、笔顺动画、成语词典与分级闪卡综合参考站。",
+        "en": "Long-running resource for character etymology, animated stroke order, idioms and graded flashcards."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Dictionary",
+        "Stroke Order",
+        "Idioms"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "written-chinese",
+      "name": "Written Chinese Dictionary",
+      "nameEn": null,
+      "url": "https://dictionary.writtenchinese.com/",
+      "domain": "dictionary.writtenchinese.com",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "高流量免费在线中英词典，带汉字笔顺动画、例句、真人发音与 HSK 分级标识。",
+        "en": "Free online Chinese dictionary featuring animated strokes, audio, example sentences and HSK tags."
+      },
+      "cost": "free",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Dictionary",
+        "Stroke Order",
+        "HSK"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "arch-chinese",
+      "name": "Arch Chinese",
+      "nameEn": null,
+      "url": "https://www.archchinese.com/",
+      "domain": "archchinese.com",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "北美中小学与高校中文教师常用的汉字笔顺、田字格描红字帖生成与词卡工具站。",
+        "en": "Teacher-favorite Chinese character dictionary, stroke animations and printable worksheet generator."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "kids",
+        "teachers"
+      ],
+      "tags": [
+        "Worksheets",
+        "Stroke Order",
+        "Teachers"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "bnu-qxk",
+      "name": "北师大汉字全息资源平台",
+      "nameEn": "BNU Holographic Hanzi Platform",
+      "url": "https://qxk.bnu.edu.cn/#/",
+      "domain": "qxk.bnu.edu.cn",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "北京师范大学研发的汉字音、形、义、用、码全息教学与字理研究平台。",
+        "en": "Beijing Normal University academic platform visualizing character form, sound, meaning and pedagogy."
+      },
+      "cost": "free",
+      "levels": [
+        "advanced",
+        "teachers"
+      ],
+      "tags": [
+        "Hanzi",
+        "Academic",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "chinese-linguipedia",
+      "name": "中华语文知识库",
+      "nameEn": "Chinese Linguipedia",
+      "url": "https://www.chinese-linguipedia.org/",
+      "domain": "chinese-linguipedia.org",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "两岸字词辨析、汉字书体演变与语文知识权威查询平台。",
+        "en": "Cross-strait Chinese vocabulary comparison, calligraphy script evolution and lexical reference."
+      },
+      "cost": "free",
+      "levels": [
+        "advanced",
+        "teachers"
+      ],
+      "tags": [
+        "Traditional",
+        "Etymology",
+        "Reference"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "hanyudacidian",
+      "name": "汉语大词典在线",
+      "nameEn": "Hanyu Da Cidian Online",
+      "url": "https://www.hanyudacidian.cn/",
+      "domain": "hanyudacidian.cn",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "古今汉语释义、书证例句与文献出处在线查询。",
+        "en": "Online lookup for historical and classical Chinese definitions, citations and usages."
+      },
+      "cost": "free",
+      "levels": [
+        "advanced",
+        "teachers"
+      ],
+      "tags": [
+        "Dictionary",
+        "Classical"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "chaziwang",
+      "name": "查字网 · 字源字典",
+      "nameEn": "Chaziwang Etymology",
+      "url": "https://chaziwang.cn/",
+      "domain": "chaziwang.cn",
+      "category": "dictionaries",
+      "summary": {
+        "zh": "按单字查阅甲骨文、金文、篆书演变及说文解字字根分析。",
+        "en": "Lookup tool tracing individual characters from oracle bone script to modern standard forms."
+      },
+      "cost": "free",
+      "levels": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "Etymology",
+        "Hanzi"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "du-chinese",
+      "name": "Du Chinese",
+      "nameEn": null,
+      "url": "https://duchinese.net/",
+      "domain": "duchinese.net",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "全球公认顶尖的中文分级故事精读与精听平台（Web + App），含真人配音、点词查词与 HSK 3.0 专题。",
+        "en": "Top-rated graded Mandarin story reader and audio app (Newbie to Master) with HSK 3.0 study guides."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Graded Reader",
+        "Audio",
+        "Web & App"
+      ],
+      "liveFeed": true,
+      "featured": true
+    },
+    {
+      "id": "realtime-mandarin",
+      "name": "RealTime Mandarin",
+      "nameEn": null,
+      "url": "https://realtimemandarin.substack.com/",
+      "domain": "realtimemandarin.substack.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "面向中高级学习者的每周时事双语精读周刊，用当代中国热点新闻学地道书面语和热词。",
+        "en": "Weekly intermediate-to-advanced Chinese news newsletter unpacking real current affairs and modern vocabulary."
+      },
+      "cost": "freemium",
+      "levels": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "Newsletter",
+        "News Reading",
+        "Vocab"
+      ],
+      "liveFeed": true,
+      "featured": true
+    },
+    {
+      "id": "chairmans-bao",
+      "name": "The Chairman's Bao",
+      "nameEn": null,
+      "url": "https://www.thechairmansbao.com/",
+      "domain": "thechairmansbao.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "全球规模最大的 HSK 1–6+ 分级中文新闻精读库，配真人朗读、划词词典与阅读测验。",
+        "en": "Largest HSK-graded Chinese news reading library with native audio, tap dictionary and quizzes."
+      },
+      "cost": "paid",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "News Reading",
+        "HSK",
+        "Audio"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "mandarin-bean",
+      "name": "Mandarin Bean",
+      "nameEn": null,
+      "url": "https://mandarinbean.com/",
+      "domain": "mandarinbean.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "更新频繁的 HSK 分级阅读与听力精读站，覆盖日常对话、传统节日与当代生活故事。",
+        "en": "Actively updated HSK-leveled Mandarin reading and listening lessons with free starter articles."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "Graded Reader",
+        "HSK",
+        "Audio"
+      ],
+      "liveFeed": true,
+      "featured": false
+    },
+    {
+      "id": "maayot",
+      "name": "Maayot",
+      "nameEn": null,
+      "url": "https://www.maayot.com/",
+      "domain": "maayot.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "每日推送一篇按水平分级的中文短故事，搭配生词解析、母语者朗读与理解小测。",
+        "en": "Daily bite-sized leveled Mandarin stories delivered via web and email with audio and comprehension checks."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "Graded Reader",
+        "Daily",
+        "Audio"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "lingq",
+      "name": "LingQ",
+      "nameEn": null,
+      "url": "https://www.lingq.com/",
+      "domain": "lingq.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "支持导入任意新闻、电子书与 YouTube 字幕的沉浸式分级精读与已知词量追踪平台。",
+        "en": "Extensive reading and listening platform letting you import Chinese articles, ebooks and YouTube videos."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Immersion",
+        "Import",
+        "Vocab Tracker"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "language-reactor",
+      "name": "Language Reactor",
+      "nameEn": null,
+      "url": "https://www.languagereactor.com/",
+      "domain": "languagereactor.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "看 YouTube / Netflix 剧集必备的双语互动字幕、点词查词、拼音标注与逐句复读浏览器插件。",
+        "en": "Must-have browser extension adding dual subtitles, pinyin, popup dictionary and sentence looping to Netflix & YouTube."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Extension",
+        "Netflix & YouTube",
+        "Subtitles"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "migaku",
+      "name": "Migaku",
+      "nameEn": null,
+      "url": "https://migaku.com/",
+      "domain": "migaku.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "沉浸式影音学习工具生态，支持一键从视频截取句子制卡、声调配色与内置 SRS 复习。",
+        "en": "Immersion-focused toolkit for one-click video sentence mining, tone coloring and integrated SRS."
+      },
+      "cost": "paid",
+      "levels": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "Immersion",
+        "Sentence Mining",
+        "SRS"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "mandarin-corner",
+      "name": "Mandarin Corner",
+      "nameEn": null,
+      "url": "https://www.mandarincorner.org/",
+      "domain": "mandarincorner.org",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "高口碑真实中国街头访谈、自然语速对话视频与 HSK 精听字幕讲义站。",
+        "en": "Real-world Mandarin street interviews and natural conversations with synced pinyin, hanzi and English transcripts."
+      },
+      "cost": "freemium",
+      "levels": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "Listening",
+        "Street Interviews",
+        "Video"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "yabla-chinese",
+      "name": "Yabla Chinese",
+      "nameEn": null,
+      "url": "https://chinese.yabla.com/",
+      "domain": "chinese.yabla.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "老牌真实中文视频沉浸精听平台，内置慢速变速、双语字幕与 Scribe 听写训练。",
+        "en": "Authentic Chinese video immersion platform featuring slow playback, interactive subtitles and dictation games."
+      },
+      "cost": "paid",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Video",
+        "Listening",
+        "Dictation"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "fluentu-chinese",
+      "name": "FluentU Chinese",
+      "nameEn": null,
+      "url": "https://www.fluentu.com/chinese/",
+      "domain": "fluentu.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "用电影片段、新闻、音乐与广告等真实中文视频搭配互动字幕和词卡学中文。",
+        "en": "Real-world Chinese video clips paired with interactive captions, contextual definitions and review quizzes."
+      },
+      "cost": "paid",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Video",
+        "Subtitles",
+        "Vocab"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "readibu",
+      "name": "Readibu",
+      "nameEn": null,
+      "url": "https://www.readibu.com/",
+      "domain": "readibu.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "专为阅读中文网文与长篇原生内容设计的点词查词阅读器，自带难度评估。",
+        "en": "Pop-up dictionary reader built specifically for tackling native Chinese web novels and long-form articles."
+      },
+      "cost": "freemium",
+      "levels": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "Web Novels",
+        "Reader",
+        "App"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "clozemaster",
+      "name": "Clozemaster",
+      "nameEn": null,
+      "url": "https://www.clozemaster.com/",
+      "domain": "clozemaster.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "基于高频语境完形填空的游戏化刷句大站，内置 HSK 词频与大规模例句库。",
+        "en": "Gamified mass-exposure sentence cloze practice organized by word frequency and HSK levels."
+      },
+      "cost": "freemium",
+      "levels": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "Sentences",
+        "SRS",
+        "Gamified"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "blcup-smartcat",
+      "name": "轻松猫中文分级阅读",
+      "nameEn": "SmartCat Graded Reading (BLCUP)",
+      "url": "https://www.blcup.com/smartcat/",
+      "domain": "blcup.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "北京语言大学出版社（北语社）出品的国际中文分级阅读与配套练习平台。",
+        "en": "Official BLCU Press graded Mandarin reading platform aligned with international curricula."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate",
+        "kids"
+      ],
+      "tags": [
+        "BLCUP",
+        "Graded Reader"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "little-fox-chinese",
+      "name": "Little Fox Chinese",
+      "nameEn": null,
+      "url": "https://chinese.littlefox.com/en",
+      "domain": "chinese.littlefox.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "免费高质量分级中文动画故事与儿歌连载，极适合少儿启蒙与零基础听力输入。",
+        "en": "Free animated Chinese story series leveled from beginner upward — great for kids and newbie input."
+      },
+      "cost": "free",
+      "levels": [
+        "beginner",
+        "kids"
+      ],
+      "tags": [
+        "Kids",
+        "Animation",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "baolingo",
+      "name": "BaoLingo",
+      "nameEn": "BaoLingo",
+      "url": "https://baolingo.app/",
+      "domain": "baolingo.app",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "主打中文跟读与听写训练的新锐学习站，提供 AI 声韵母与声调诊断反馈。",
+        "en": "Mandarin shadowing and dictation practice web app with AI feedback on initials, finals, and tones."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "跟读",
+        "听写",
+        "AI纠音"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "iochinese",
+      "name": "ioChinese",
+      "nameEn": "ioChinese",
+      "url": "https://www.iochinese.com/",
+      "domain": "iochinese.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "对齐 HSK 3.0（1–9 级）大纲的独立中文分级阅读平台，支持按难度渐进精读与查词。",
+        "en": "Independent graded Chinese reading platform aligned to HSK 3.0 levels 1–9 with built-in lookup."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "HSK 3.0",
+        "分级精读",
+        "独立产品"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "fluentide",
+      "name": "Fluentide",
+      "nameEn": "Fluentide",
+      "url": "https://fluentide.com/",
+      "domain": "fluentide.com",
+      "category": "reading-listening",
+      "summary": {
+        "zh": "聚焦可理解输入的中文听力训练站，通过分级音频与逐句对照提升真实语境听力理解。",
+        "en": "Chinese listening practice platform built around comprehensible input with leveled audio and interactive transcripts."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "听力",
+        "可理解输入",
+        "精听"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "hellochinese",
+      "name": "HelloChinese",
+      "nameEn": null,
+      "url": "https://www.hellochinese.cc/",
+      "domain": "hellochinese.cc",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "海外口碑顶尖的零基础到中级中文自学 App，系统覆盖拼音声调、语法、汉字书写与沉浸故事。",
+        "en": "Top-recommended beginner-to-intermediate Mandarin app covering pinyin, tones, grammar, writing and stories."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "App",
+        "Beginner",
+        "HSK"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "lingodeer",
+      "name": "LingoDeer",
+      "nameEn": null,
+      "url": "https://www.lingodeer.com/",
+      "domain": "lingodeer.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "专注中日韩等亚洲语言的语法体系交互课程大厂，Web 与 App 进度实时同步。",
+        "en": "Grammar-first interactive Asian language app with structured Mandarin lessons across web and mobile."
+      },
+      "cost": "paid",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "App",
+        "Grammar",
+        "Web"
+      ],
+      "liveFeed": true,
+      "featured": false
+    },
+    {
+      "id": "chineseskill",
+      "name": "ChineseSkill",
+      "nameEn": null,
+      "url": "https://www.chineseskill.com/",
+      "domain": "chineseskill.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "专注零基础中文启蒙的游戏化互动微课应用，支持拼音、声调识别与情景小测。",
+        "en": "Gamified beginner Mandarin app with bite-sized lessons, tone practice and survival dialogues."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner"
+      ],
+      "tags": [
+        "App",
+        "Beginner",
+        "Gamified"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "duolingo",
+      "name": "Duolingo",
+      "nameEn": null,
+      "url": "https://www.duolingo.com/",
+      "domain": "duolingo.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "全球用户规模最大的游戏化语言学习平台，适合零基础建立每日学中文习惯。",
+        "en": "World's largest gamified language app with a free Mandarin course ideal for daily habit building."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner"
+      ],
+      "tags": [
+        "App",
+        "Gamified",
+        "Free Tier"
+      ],
+      "liveFeed": true,
+      "featured": false
+    },
+    {
+      "id": "anki",
+      "name": "Anki",
+      "nameEn": "Anki (Open-Source SRS)",
+      "url": "https://apps.ankiweb.net/",
+      "domain": "apps.ankiweb.net",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "全球开源间隔重复记忆软件（内置 FSRS 算法），海量免费中文词表、句卡与分级听读牌组生态。",
+        "en": "Free open-source spaced repetition flashcard software (FSRS) powering global Mandarin deck ecosystems."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "SRS",
+        "Open Source",
+        "Free"
+      ],
+      "liveFeed": true,
+      "featured": true
+    },
+    {
+      "id": "ninchanese",
+      "name": "Ninchanese",
+      "nameEn": null,
+      "url": "https://ninchanese.com/",
+      "domain": "ninchanese.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "运营十余年的纯 Web 游戏化 HSK 1–6 全闭环学习平台，整合词汇 SRS、语法、造句与口语。",
+        "en": "Long-standing gamified web platform covering HSK 1–6 vocab SRS, sentence building, grammar and speaking."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "HSK",
+        "Gamified",
+        "Web"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "chinesefor-us",
+      "name": "ChineseFor.Us",
+      "nameEn": null,
+      "url": "https://chinesefor.us/",
+      "domain": "chinesefor.us",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "海外社区高口碑纯 Web HSK 分级视频体系课，逻辑清晰、配套练习完整。",
+        "en": "Well-reviewed structured HSK video curriculum with interactive quizzes, flashcards and study guides."
+      },
+      "cost": "paid",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Video Course",
+        "HSK"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "chinese-zero-to-hero",
+      "name": "Chinese Zero To Hero",
+      "nameEn": null,
+      "url": "https://www.chinesezerotohero.com/",
+      "domain": "chinesezerotohero.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "覆盖 HSK 1–6 全级别标准教程的海外高口碑系统视频课程与语料检索生态。",
+        "en": "Comprehensive HSK 1–6 video course series paired with real-media lookup and grammar tools."
+      },
+      "cost": "paid",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Video Course",
+        "HSK 1-6"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "yoyochinese",
+      "name": "Yoyo Chinese",
+      "nameEn": null,
+      "url": "https://yoyochinese.com/",
+      "domain": "yoyochinese.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "面向英语母语者的系统汉语视频课，以通俗拆解拼音、语法与真实街头采访著称。",
+        "en": "Structured video courses built for English speakers, famous for clear pinyin explanations and street interviews."
+      },
+      "cost": "paid",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Video Course",
+        "Pinyin"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "mandarin-blueprint",
+      "name": "Mandarin Blueprint",
+      "nameEn": null,
+      "url": "https://www.mandarinblueprint.com/",
+      "domain": "mandarinblueprint.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "主打“汉字电影记忆法（Hanzi Movie Method）”与沉浸式路径的高体系化中文课程。",
+        "en": "Structured Mandarin mastery curriculum known for its mnemonic Hanzi Movie Method and immersion roadmap."
+      },
+      "cost": "paid",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Mnemonics",
+        "Hanzi",
+        "Course"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "chinesepod",
+      "name": "ChinesePod",
+      "nameEn": null,
+      "url": "https://www.chinesepod.com/",
+      "domain": "chinesepod.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "运营 20 年的老牌中文音视频分级课程库，积累数千节从入门到高级的真实对话课。",
+        "en": "Veteran Chinese audio & video podcast library with thousands of leveled dialogue lessons and transcripts."
+      },
+      "cost": "paid",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Podcast",
+        "Dialogues",
+        "Archive"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "chineseclass101",
+      "name": "ChineseClass101",
+      "nameEn": null,
+      "url": "https://www.chineseclass101.com/",
+      "domain": "chineseclass101.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "全级别音视频播客课、PDF 讲义与词卡库，适合碎片时间磨耳朵入门。",
+        "en": "Extensive library of bite-sized Mandarin audio/video lessons, PDF notes and word banks."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Podcast",
+        "Audio",
+        "Course"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "immersive-chinese",
+      "name": "Immersive Chinese",
+      "nameEn": null,
+      "url": "https://immersivechinese.com/",
+      "domain": "immersivechinese.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "口碑极佳的纯中文渐进式可理解输入微课，通过高频复现循序掌握核心句型与听力。",
+        "en": "Acclaimed pure-Chinese comprehensible-input course building fluency sentence by sentence with native audio."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Comprehensible Input",
+        "Audio"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "glossika",
+      "name": "Glossika",
+      "nameEn": null,
+      "url": "https://ai.glossika.com/",
+      "domain": "ai.glossika.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "通过海量母语整句音频高频跟读与 AI 间隔复习强化语感与自然口语输出。",
+        "en": "High-repetition native sentence audio training with adaptive AI spacing for natural speech rhythm."
+      },
+      "cost": "paid",
+      "levels": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "Speaking",
+        "Audio",
+        "Shadowing"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "pimsleur",
+      "name": "Pimsleur Mandarin",
+      "nameEn": null,
+      "url": "https://www.pimsleur.com/",
+      "domain": "pimsleur.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "经典纯音频跟读口语训练体系，适合通勤或零基础快速练出开口反应与声调。",
+        "en": "Classic 30-minute audio-only speaking drills designed for hands-free pronunciation and recall."
+      },
+      "cost": "paid",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Audio",
+        "Speaking"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "busuu",
+      "name": "Busuu",
+      "nameEn": null,
+      "url": "https://www.busuu.com/",
+      "domain": "busuu.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "提供分级中文课程与全球母语者作业互评社区的综合语言学习平台。",
+        "en": "Structured Mandarin courses paired with a global native-speaker feedback community."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "App",
+        "Community",
+        "Corrections"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "mango-languages",
+      "name": "Mango Languages",
+      "nameEn": null,
+      "url": "https://mangolanguages.com/",
+      "domain": "mangolanguages.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "北美公共图书馆广泛免费接入的实用中文对话互动课程与文化注释平台。",
+        "en": "Practical conversational Mandarin course widely accessible for free via North American public libraries."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner"
+      ],
+      "tags": [
+        "Library Free",
+        "Conversation"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "tofu-learn",
+      "name": "Tofu Learn",
+      "nameEn": null,
+      "url": "https://www.tofulearn.com/",
+      "domain": "tofulearn.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "社区常驻推荐的免费纯 Web 汉字手写识别 + SRS 闪卡背词站，内置完整 HSK 词库。",
+        "en": "Community-favorite free web SRS flashcard app with built-in character writing recognition and HSK decks."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Free",
+        "Handwriting",
+        "SRS"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "be-chinese",
+      "name": "Be Chinese",
+      "nameEn": null,
+      "url": "https://be-chinese.com/zh",
+      "domain": "be-chinese.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "免费的 AI 每日中文学习计划、HSK 1–6 闪卡与轻量练习工具站。",
+        "en": "Free AI-assisted daily study planner and HSK 1–6 flashcard practice web app."
+      },
+      "cost": "free",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "AI",
+        "HSK",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "saymei",
+      "name": "SayMei",
+      "nameEn": "SayMei",
+      "url": "https://www.saymei.app/",
+      "domain": "saymei.app",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "新锐 AI 中文口语陪练应用，主打情景对话练习、实时声调检测与语法纠偏。",
+        "en": "AI Mandarin speaking coach focused on conversational practice, real-time tone checking, and grammar feedback."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "AI口语",
+        "声调检测",
+        "陪练"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "doudou-chinese",
+      "name": "DouDou Chinese",
+      "nameEn": "DouDou Chinese",
+      "url": "https://doudou-chinese.com/",
+      "domain": "doudou-chinese.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "独立团队打造的中文句式、听力训练与 AI 造句批改平台，适合系统夯实日常表达。",
+        "en": "Independent Mandarin learning platform for sentence patterns, listening drills, and AI sentence correction."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "句式",
+        "听力",
+        "AI改句"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "memrise",
+      "name": "Memrise 中文",
+      "nameEn": "Memrise",
+      "url": "https://www.memrise.com/",
+      "domain": "memrise.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "老牌多语种学习平台，结合间隔重复记忆与大量母语者实景短视频讲解地道中文表达。",
+        "en": "Established language platform pairing spaced repetition with native-speaker video clips for practical Mandarin."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "母语短视频",
+        "记忆曲线",
+        "多语平台"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "mondly",
+      "name": "Mondly 中文",
+      "nameEn": "Mondly",
+      "url": "https://www.mondly.com/",
+      "domain": "mondly.com",
+      "category": "courses-apps",
+      "summary": {
+        "zh": "培生（Pearson）旗下多语种互动课程平台，提供主题式日常中文会话与语音识别练习。",
+        "en": "Pearson-owned interactive language app offering bite-sized daily Mandarin lessons and speech practice."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "互动课程",
+        "对话",
+        "培生"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "italki",
+      "name": "italki",
+      "nameEn": null,
+      "url": "https://www.italki.com/",
+      "domain": "italki.com",
+      "category": "tutors-kids",
+      "summary": {
+        "zh": "全球最大的 1v1 真人语言外教撮合平台，中文专业教师与陪练供给极其丰富且按节付费。",
+        "en": "World's largest 1-on-1 language tutor marketplace with thousands of certified Chinese teachers and community tutors."
+      },
+      "cost": "paid",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "1v1 Tutors",
+        "Speaking"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "amazingtalker",
+      "name": "AmazingTalker",
+      "nameEn": null,
+      "url": "https://en.amazingtalker.com/",
+      "domain": "en.amazingtalker.com",
+      "category": "tutors-kids",
+      "summary": {
+        "zh": "港台及海外热门 1v1 在线外教平台，可按普通话/繁体、HSK、商务或少儿中文自由选师。",
+        "en": "Flexible 1-on-1 online tutoring marketplace with strong Simplified & Traditional Mandarin teacher selection."
+      },
+      "cost": "paid",
+      "levels": [
+        "all",
+        "kids"
+      ],
+      "tags": [
+        "1v1 Tutors",
+        "Flexible"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "cli-guilin",
+      "name": "CLI 中文学院",
+      "nameEn": "CLI (Chinese Language Institute)",
+      "url": "https://studycli.org/",
+      "domain": "studycli.org",
+      "category": "tutors-kids",
+      "summary": {
+        "zh": "桂林知名一对一沉浸式中文学校与线上 1v1 课程，同时持续产出高质中文语法与文化博客。",
+        "en": "Guilin-based Mandarin immersion school and online 1-on-1 program with a prolific Chinese study blog."
+      },
+      "cost": "paid",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Immersion",
+        "1v1 Tutors",
+        "Blog"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "goeast-mandarin",
+      "name": "GoEast Mandarin",
+      "nameEn": null,
+      "url": "https://goeastmandarin.com/",
+      "domain": "goeastmandarin.com",
+      "category": "tutors-kids",
+      "summary": {
+        "zh": "上海老牌面向欧美学员的线上/线下精品中文学校，主打生活实用口语与 HSK 系统课。",
+        "en": "Shanghai-founded boutique Mandarin school offering structured online and in-person HSK and spoken courses."
+      },
+      "cost": "paid",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "School",
+        "1v1 Tutors",
+        "HSK"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "thats-mandarin",
+      "name": "That's Mandarin",
+      "nameEn": null,
+      "url": "https://www.thatsmandarin.com/",
+      "domain": "thatsmandarin.com",
+      "category": "tutors-kids",
+      "summary": {
+        "zh": "运营近 20 年的北京/上海线下与线上中文学校，自研 NihaoCafe 互动学习平台。",
+        "en": "Established Chinese school with Beijing/Shanghai campuses and its own NihaoCafe online learning platform."
+      },
+      "cost": "paid",
+      "levels": [
+        "all",
+        "kids"
+      ],
+      "tags": [
+        "School",
+        "NihaoCafe"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "echineselearning",
+      "name": "eChineseLearning",
+      "nameEn": null,
+      "url": "https://www.echineselearning.com/",
+      "domain": "echineselearning.com",
+      "category": "tutors-kids",
+      "summary": {
+        "zh": "运营近 20 年的海外 1v1 在线中文机构，覆盖成人商务、HSK、AP / IB 中文与少儿课程。",
+        "en": "Long-running 1-on-1 online Chinese school covering HSK, AP/IB Chinese, business and kids classes."
+      },
+      "cost": "paid",
+      "levels": [
+        "all",
+        "kids"
+      ],
+      "tags": [
+        "1v1 Tutors",
+        "AP & HSK"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "lingoace",
+      "name": "LingoAce",
+      "nameEn": null,
+      "url": "https://www.lingoace.com/",
+      "domain": "lingoace.com",
+      "category": "tutors-kids",
+      "summary": {
+        "zh": "面向海外 3–15 岁华裔及非华裔青少儿的头部在线中文互动直播课平台。",
+        "en": "Leading global online Chinese live-class platform tailored for ages 3–15 across heritage and non-heritage tracks."
+      },
+      "cost": "paid",
+      "levels": [
+        "kids"
+      ],
+      "tags": [
+        "Kids",
+        "Live Classes"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "wukong-chinese",
+      "name": "悟空中文 WuKong",
+      "nameEn": "WuKong Education",
+      "url": "https://www.wukongsch.com/",
+      "domain": "wukongsch.com",
+      "category": "tutors-kids",
+      "summary": {
+        "zh": "海外青少儿在线中文头部品牌，主打小班与 1v1 直播互动中文课。",
+        "en": "Major overseas youth online Chinese school offering small-group and 1-on-1 live courses."
+      },
+      "cost": "paid",
+      "levels": [
+        "kids"
+      ],
+      "tags": [
+        "Kids",
+        "Live Classes"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "lingo-bus",
+      "name": "Lingo Bus",
+      "nameEn": null,
+      "url": "https://www.lingobus.com/",
+      "domain": "lingobus.com",
+      "category": "tutors-kids",
+      "summary": {
+        "zh": "面向海外 5–12 岁少儿的 1v1 沉浸式在线中文启蒙平台。",
+        "en": "1-on-1 immersive online Mandarin classes built for children aged 5–12."
+      },
+      "cost": "paid",
+      "levels": [
+        "kids"
+      ],
+      "tags": [
+        "Kids",
+        "1v1 Tutors"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "echineseworld",
+      "name": "易中文 eChineseWorld",
+      "nameEn": "eChineseWorld",
+      "url": "https://www.echineseworld.com/Contents/",
+      "domain": "echineseworld.com",
+      "category": "tutors-kids",
+      "summary": {
+        "zh": "面向中小学生的海外少儿中文互动课件与 YCT 考级课程资源。",
+        "en": "Interactive youth Chinese courseware and YCT exam programs for K–12 learners."
+      },
+      "cost": "paid",
+      "levels": [
+        "kids"
+      ],
+      "tags": [
+        "Kids",
+        "YCT"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "chinese-grammar-wiki",
+      "name": "Chinese Grammar Wiki",
+      "nameEn": null,
+      "url": "https://resources.allsetlearning.com/chinese/grammar/",
+      "domain": "resources.allsetlearning.com",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "AllSet Learning 出品的全球最强免费中文分级语法百科（A1–C1），例句地道、结构清晰。",
+        "en": "The internet's definitive free Mandarin grammar encyclopedia (A1–C1) by AllSet Learning."
+      },
+      "cost": "free",
+      "levels": [
+        "all",
+        "teachers"
+      ],
+      "tags": [
+        "Grammar",
+        "Wiki",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": true
+    },
+    {
+      "id": "hacking-chinese",
+      "name": "Hacking Chinese",
+      "nameEn": null,
+      "url": "https://www.hackingchinese.com/",
+      "domain": "hackingchinese.com",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "Olle Linge 主持的全球第一中文学习方法论站点，涵盖听说读写策略、AI 辅助评测与月度挑战赛。",
+        "en": "Premier evidence-based Mandarin study methodology blog, podcast and monthly learning challenges by Olle Linge."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Methodology",
+        "Podcast",
+        "Free"
+      ],
+      "liveFeed": true,
+      "featured": true
+    },
+    {
+      "id": "im-learning-mandarin",
+      "name": "I'm Learning Mandarin",
+      "nameEn": null,
+      "url": "https://imlearningmandarin.com/",
+      "domain": "imlearningmandarin.com",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "深度访谈高水平中文学习者与教师，拆解真实流利度养成路径、听力突破与工具实测。",
+        "en": "In-depth interviews with fluent non-native Mandarin speakers, study experiments and tool reviews."
+      },
+      "cost": "free",
+      "levels": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "Interviews",
+        "Fluency",
+        "Blog"
+      ],
+      "liveFeed": true,
+      "featured": false
+    },
+    {
+      "id": "chineseboost",
+      "name": "ChineseBoost",
+      "nameEn": null,
+      "url": "https://www.chineseboost.com/",
+      "domain": "chineseboost.com",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "欧美高口碑免费中文语法专题解析与 HSK 备考指南站，讲透易混淆结构。",
+        "en": "Clear, practical Mandarin grammar explainers and HSK exam guides written for self-learners."
+      },
+      "cost": "free",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Grammar",
+        "HSK",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "digmandarin",
+      "name": "DigMandarin",
+      "nameEn": null,
+      "url": "https://www.digmandarin.com/",
+      "domain": "digmandarin.com",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "海外中文学习攻略、应用横向评测与 HSK 备考资源汇总门户。",
+        "en": "Mandarin learning resource portal with app comparisons, study guides and HSK tips."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Reviews",
+        "Guides",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "cli-pinyin-chart",
+      "name": "CLI 互动中文拼音表",
+      "nameEn": "CLI Interactive Pinyin Chart",
+      "url": "https://studycli.org/zh-CN/pinyin-chart/",
+      "domain": "studycli.org",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "覆盖全部声母韵母组合与四声真人朗读的免费互动汉语拼音表。",
+        "en": "Complete interactive Mandarin pinyin chart with native audio for all four tones."
+      },
+      "cost": "free",
+      "levels": [
+        "beginner"
+      ],
+      "tags": [
+        "Pinyin",
+        "Tones",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "pinyin-info",
+      "name": "Pinyin.info",
+      "nameEn": null,
+      "url": "https://pinyin.info/index.html",
+      "domain": "pinyin.info",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "经典英文汉语拼音百科与中文罗马化资讯站，详尽解答拼写与声调标注规范。",
+        "en": "Comprehensive guide to Hanyu Pinyin rules, orthography and Mandarin Romanization news."
+      },
+      "cost": "free",
+      "levels": [
+        "all",
+        "teachers"
+      ],
+      "tags": [
+        "Pinyin",
+        "Reference",
+        "News"
+      ],
+      "liveFeed": true,
+      "featured": false
+    },
+    {
+      "id": "language-player-grammar",
+      "name": "Language Player 语法表",
+      "nameEn": "Language Player Grammar",
+      "url": "https://languageplayer.io/en/zh/grammar/",
+      "domain": "languageplayer.io",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "按 HSK 级别整理的英文对照中文语法速查表与真实视频例句检索。",
+        "en": "HSK-indexed Chinese grammar table paired with real-world video clip examples."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Grammar",
+        "HSK",
+        "Examples"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "manfenyufa",
+      "name": "满分语法中文纠错",
+      "nameEn": "Manfenyufa Chinese Grammar Checker",
+      "url": "https://zh.manfenyufa.com/",
+      "domain": "zh.manfenyufa.com",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "在线中文病句检查、语法纠错与错别字辅助诊断工具。",
+        "en": "Online Chinese sentence proofreading tool detecting typos and common grammatical errors."
+      },
+      "cost": "free",
+      "levels": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "Writing",
+        "Grammar Check"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "qqxiuzi-pinyin",
+      "name": "千千秀字拼音转换",
+      "nameEn": "QQXiuzi Pinyin Converter",
+      "url": "https://www.qqxiuzi.cn/zh/pinyin/",
+      "domain": "qqxiuzi.cn",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "支持多音字智能识别、声调样式切换的在线批量汉字转拼音工具。",
+        "en": "Batch hanzi-to-pinyin converter supporting polyphonic characters and tone formatting."
+      },
+      "cost": "free",
+      "levels": [
+        "all",
+        "teachers"
+      ],
+      "tags": [
+        "Pinyin",
+        "Tool",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "seeingspeech",
+      "name": "Seeing Speech 声道动画",
+      "nameEn": "Seeing Speech MRI Phonetics",
+      "url": "https://seeingspeech.ac.uk/",
+      "domain": "seeingspeech.ac.uk",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "格拉斯哥大学核磁共振真实声道矢状面发音演示，直观理解卷舌音与舌面音口腔位置。",
+        "en": "Real MRI vocal-tract videos visualizing tongue and mouth positions for tricky consonants and vowels."
+      },
+      "cost": "free",
+      "levels": [
+        "beginner",
+        "teachers"
+      ],
+      "tags": [
+        "Phonetics",
+        "Pronunciation",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "pink-trombone",
+      "name": "Pink Trombone 发音模拟器",
+      "nameEn": "Pink Trombone Vocal Tract",
+      "url": "https://dood.al/pinktrombone/",
+      "domain": "dood.al",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "可实时拖拽口腔舌位与喉部的互动声道合成器，直观演示发音原理。",
+        "en": "Interactive vocal-tract synthesizer for experimenting hands-on with articulation and sound production."
+      },
+      "cost": "free",
+      "levels": [
+        "beginner",
+        "teachers"
+      ],
+      "tags": [
+        "Phonetics",
+        "Interactive",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "hwxnet-pinyin",
+      "name": "汉语言文学网 · 转拼音",
+      "nameEn": "HWXNet Pinyin Converter",
+      "url": "https://py.hwxnet.com/",
+      "domain": "py.hwxnet.com",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "免费在线批量汉字转拼音与声调标注工具，支持多音字对照与中文教案快速注音。",
+        "en": "Free online Chinese-to-pinyin converter with tone marks for quick annotation and lesson prep."
+      },
+      "cost": "free",
+      "levels": [
+        "all",
+        "teachers"
+      ],
+      "tags": [
+        "拼音",
+        "声调标注",
+        "工具"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "sammy-ipa",
+      "name": "国际音标发音剖面图 (Sammy)",
+      "nameEn": "Interactive Sagittal Section (Sammy)",
+      "url": "https://incl.pl/sammy/",
+      "domain": "incl.pl",
+      "category": "grammar-guides",
+      "summary": {
+        "zh": "可视化口腔舌位与国际音标（IPA）互动剖面演示，适合中文声母发音部位教学与纠音。",
+        "en": "Interactive vocal tract sagittal section demonstrating IPA articulation points for Mandarin phonetics teaching."
+      },
+      "cost": "free",
+      "levels": [
+        "all",
+        "teachers"
+      ],
+      "tags": [
+        "发音",
+        "舌位",
+        "语音学"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "world-of-chinese",
+      "name": "汉语世界 The World of Chinese",
+      "nameEn": "The World of Chinese",
+      "url": "https://www.theworldofchinese.com/",
+      "domain": "theworldofchinese.com",
+      "category": "culture-media",
+      "summary": {
+        "zh": "商务印书馆旗下全球知名中国语言与文化英文刊物，深度报道方言、热词、汉字与当代社会。",
+        "en": "Flagship English-language magazine exploring Chinese language, dialects, idioms and contemporary life."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Culture",
+        "Language",
+        "Magazine"
+      ],
+      "liveFeed": true,
+      "featured": true
+    },
+    {
+      "id": "whats-on-weibo",
+      "name": "What's on Weibo",
+      "nameEn": null,
+      "url": "https://www.whatsonweibo.com/",
+      "domain": "whatsonweibo.com",
+      "category": "culture-media",
+      "summary": {
+        "zh": "长期追踪中文社交媒体热梗、网络流行词与当代社会舆论话题的独立文化站。",
+        "en": "Independent outlet decoding Chinese social media trends, viral internet slang and everyday cultural debates."
+      },
+      "cost": "freemium",
+      "levels": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "Slang",
+        "Weibo",
+        "Culture"
+      ],
+      "liveFeed": true,
+      "featured": false
+    },
+    {
+      "id": "radii-china",
+      "name": "RADII China",
+      "nameEn": null,
+      "url": "https://radii.co/",
+      "domain": "radii.co",
+      "category": "culture-media",
+      "summary": {
+        "zh": "聚焦中国当代青年文化、独立音乐、影视动漫、数字亚文化与新词的英文媒体。",
+        "en": "English-language media covering Chinese youth culture, pop music, film, digital slang and creative trends."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Youth Culture",
+        "Media",
+        "Free"
+      ],
+      "liveFeed": true,
+      "featured": false
+    },
+    {
+      "id": "sixth-tone",
+      "name": "第六声 Sixth Tone",
+      "nameEn": "Sixth Tone",
+      "url": "https://www.sixthtone.com/",
+      "domain": "sixthtone.com",
+      "category": "culture-media",
+      "summary": {
+        "zh": "聚焦当代中国教育、社会生活、语言文化与普通人故事的高质量英文深度报道。",
+        "en": "In-depth English reporting on modern Chinese society, education, cultural shifts and daily life."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Society",
+        "Culture",
+        "Free"
+      ],
+      "liveFeed": true,
+      "featured": false
+    },
+    {
+      "id": "language-log",
+      "name": "Language Log",
+      "nameEn": null,
+      "url": "https://languagelog.ldc.upenn.edu/nll/",
+      "domain": "languagelog.ldc.upenn.edu",
+      "category": "culture-media",
+      "summary": {
+        "zh": "宾夕法尼亚大学知名语言学学者集体博客，高频探讨汉语语法、汉字、翻译与东亚语言现象。",
+        "en": "Renowned University of Pennsylvania linguistics blog frequently examining Chinese script, phonology and usage."
+      },
+      "cost": "free",
+      "levels": [
+        "advanced",
+        "teachers"
+      ],
+      "tags": [
+        "Linguistics",
+        "Blog",
+        "Free"
+      ],
+      "liveFeed": true,
+      "featured": false
+    },
+    {
+      "id": "blcu-bcc",
+      "name": "北语 BCC 汉语语料库",
+      "nameEn": "BLCU Corpus Center (BCC)",
+      "url": "https://bcc.blcu.edu.cn/",
+      "domain": "bcc.blcu.edu.cn",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "北京语言大学百亿字级现代与古代汉语语料检索平台，辨析地道搭配与真实用法必备。",
+        "en": "Beijing Language and Culture University's multi-billion-character corpus for verifying authentic collocations."
+      },
+      "cost": "free",
+      "levels": [
+        "advanced",
+        "teachers"
+      ],
+      "tags": [
+        "Corpus",
+        "BLCU",
+        "Free"
+      ],
+      "liveFeed": true,
+      "featured": true
+    },
+    {
+      "id": "shihan-isclt",
+      "name": "世界汉语教学学会",
+      "nameEn": "ISCLT (World Chinese Teaching)",
+      "url": "https://shihan-org.chinese.cn/",
+      "domain": "shihan-org.chinese.cn",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "国际中文教育权威学术组织，发布核心期刊目录、全球学术研讨会与等级标准研究动态。",
+        "en": "International Society for Chinese Language Teaching publishing core journal catalogs, symposia and standards research."
+      },
+      "cost": "free",
+      "levels": [
+        "teachers",
+        "advanced"
+      ],
+      "tags": [
+        "Academic",
+        "Official",
+        "ISCLT"
+      ],
+      "liveFeed": true,
+      "featured": true
+    },
+    {
+      "id": "hsk3-github",
+      "name": "HSK 3.0 开源词表与数据",
+      "nameEn": "HSK 3.0 Open Dataset (GitHub)",
+      "url": "https://github.com/krmanik/HSK-3.0",
+      "domain": "github.com",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "GitHub 开源 HSK 1–9 级汉字、词汇与手写结构化数据，方便自制 Anki 牌组或开发学习工具。",
+        "en": "Open-source HSK 1–9 wordlists, character tables and handwriting data for Anki decks and developers."
+      },
+      "cost": "free",
+      "levels": [
+        "all",
+        "teachers"
+      ],
+      "tags": [
+        "Open Source",
+        "HSK 3.0",
+        "Dataset"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "hanlp-demo",
+      "name": "HanLP 自然语言分析台",
+      "nameEn": "HanLP Chinese NLP Dashboard",
+      "url": "https://www.hanlp.com/semantics/dashboard/index",
+      "domain": "hanlp.com",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "直观展示中文分词、词性标注、句法依存树与语义分析的开源 NLP 在线演示台。",
+        "en": "Interactive Chinese NLP visualizer for word segmentation, POS tagging and syntactic dependency parsing."
+      },
+      "cost": "free",
+      "levels": [
+        "advanced",
+        "teachers"
+      ],
+      "tags": [
+        "NLP",
+        "Segmentation",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "eduhk-ipcle",
+      "name": "港教大中文教育国际平台",
+      "nameEn": "EdUHK IPCLE",
+      "url": "https://ipcle.eduhk.hk/%E4%B8%BB%E9%A0%81",
+      "domain": "ipcle.eduhk.hk",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "香港教育大学国际中文教学法、课程设计与多语种教研公开资源库。",
+        "en": "Education University of Hong Kong international portal for Chinese pedagogy and teaching materials."
+      },
+      "cost": "free",
+      "levels": [
+        "teachers"
+      ],
+      "tags": [
+        "University",
+        "Teaching",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "yale-exchange",
+      "name": "耶鲁初中级中文交流网",
+      "nameEn": "Yale Chinese Exchange",
+      "url": "https://campuspress.yale.edu/exchange/",
+      "domain": "campuspress.yale.edu",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "耶鲁大学分享的初中级汉语教学法、课堂活动设计与公开教案库。",
+        "en": "Yale University's open exchange of elementary and intermediate Mandarin lesson plans and pedagogy."
+      },
+      "cost": "free",
+      "levels": [
+        "teachers"
+      ],
+      "tags": [
+        "Yale",
+        "Teaching",
+        "Free"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "openlanguage-au",
+      "name": "OpenLanguage 中文教研",
+      "nameEn": "OpenLanguage Chinese (Australia)",
+      "url": "https://openlanguage.org.au/",
+      "domain": "openlanguage.org.au",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "澳洲高校开放语言项目，整合系统汉语教学大纲与开放学术课程资源。",
+        "en": "Australian open-access university initiative publishing structured Mandarin teaching modules."
+      },
+      "cost": "free",
+      "levels": [
+        "all",
+        "teachers"
+      ],
+      "tags": [
+        "University",
+        "Open Access"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "us-cn-language",
+      "name": "美国中文教学资源网",
+      "nameEn": "US-CN Language (ACTFL)",
+      "url": "https://www.us-cn-language.com/",
+      "domain": "us-cn-language.com",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "对接美国 ACTFL 标准的中文词汇、语法与 K–12 课堂教学素材库。",
+        "en": "ACTFL-aligned Mandarin vocabulary, grammar explanations and K–12 classroom resources."
+      },
+      "cost": "free",
+      "levels": [
+        "beginner",
+        "intermediate",
+        "teachers"
+      ],
+      "tags": [
+        "ACTFL",
+        "Teachers"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "fltrp-unipus",
+      "name": "外研国际智慧教育",
+      "nameEn": "FLTRP Global Unipus",
+      "url": "https://global.unipus.cn/",
+      "domain": "global.unipus.cn",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "外研社国际中文数字教材与高校智慧教学平台。",
+        "en": "Foreign Language Teaching and Research Press digital platform for international Chinese courses."
+      },
+      "cost": "freemium",
+      "levels": [
+        "all",
+        "teachers"
+      ],
+      "tags": [
+        "Textbooks",
+        "FLTRP"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "mxmind-ai",
+      "name": "MXMind 国际中文 AI 教研",
+      "nameEn": "MXMind AI Teaching",
+      "url": "https://www.mxmind.ai/#/?tab=all",
+      "domain": "mxmind.ai",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "面向国际中文教师的 AI 智能备课、课件生成与教研工具平台。",
+        "en": "AI-powered lesson planning and instructional design workspace for international Chinese teachers."
+      },
+      "cost": "freemium",
+      "levels": [
+        "teachers"
+      ],
+      "tags": [
+        "AI",
+        "Teachers"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "ichinese-aigc",
+      "name": "爱中文 AIGC 案例库",
+      "nameEn": "iChinese AIGC Showcase",
+      "url": "https://aigc.ichinese.cn/",
+      "domain": "aigc.ichinese.cn",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "国际中文教育领域人工智能创新教学应用案例展示平台。",
+        "en": "Showcase of generative AI applications and classroom innovations in Chinese language education."
+      },
+      "cost": "free",
+      "levels": [
+        "teachers"
+      ],
+      "tags": [
+        "AI",
+        "Teaching",
+        "Cases"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "ctrdg-github",
+      "name": "CTRDG 中文可读性数据集",
+      "nameEn": "CTRDG Readability Dataset",
+      "url": "https://github.com/CocoTan1020/CTRDG",
+      "domain": "github.com",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "开源中文文本难度与可读性分级数据集，适合分级阅读算法与教研研究。",
+        "en": "Open Chinese text readability and difficulty grading dataset for research and graded-reader tooling."
+      },
+      "cost": "free",
+      "levels": [
+        "teachers"
+      ],
+      "tags": [
+        "Open Source",
+        "Dataset",
+        "Readability"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "confucius-tashkent",
+      "name": "塔什干孔院 HSK/YCT 资料库",
+      "nameEn": "Tashkent CI HSK/YCT Archive",
+      "url": "https://confucius-tashkent.uz/zh/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99/",
+      "domain": "confucius-tashkent.uz",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "整理汇集免费 HSK 与 YCT 历年练习资料与基础讲义下载页。",
+        "en": "Public download archive of HSK and YCT study materials hosted by the Tashkent Confucius Institute."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "HSK",
+        "YCT",
+        "Downloads"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "c3-dataset",
+      "name": "C3 中文阅读理解数据集",
+      "nameEn": "C3 Chinese Reading Comprehension Dataset",
+      "url": "https://dataset.org/c3/",
+      "domain": "dataset.org",
+      "category": "academic-corpora",
+      "summary": {
+        "zh": "源自真实汉语水平考试与对话语料的自由形式多选中文阅读理解评测数据集。",
+        "en": "Benchmark multiple-choice Chinese reading comprehension dataset drawn from real Mandarin exams and dialogues."
+      },
+      "cost": "free",
+      "levels": [
+        "advanced",
+        "teachers"
+      ],
+      "tags": [
+        "数据集",
+        "阅读理解",
+        "NLP"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "studyinchina-vn",
+      "name": "StudyInChina 越南来华留学",
+      "nameEn": "StudyInChina (Vietnam)",
+      "url": "https://studyinchina.io/cn",
+      "domain": "studyinchina.io",
+      "category": "regional-vn",
+      "summary": {
+        "zh": "面向越南及东南亚学生的来华留学院校检索、CSC 与各省奖学金申请资讯站。",
+        "en": "Portal guiding Vietnamese and Southeast Asian students on Chinese universities and scholarships."
+      },
+      "cost": "free",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Vietnam",
+        "Scholarships"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "prepedu",
+      "name": "PrepEdu AI 语言平台",
+      "nameEn": "PrepEdu AI Test Prep",
+      "url": "https://prepedu.com/en/",
+      "domain": "prepedu.com",
+      "category": "regional-vn",
+      "summary": {
+        "zh": "越南头部 AI 语言学习与模考平台，提供 HSK 备考路线与智能口语/写作批改。",
+        "en": "Leading Vietnamese AI language test-prep platform offering structured HSK courses and virtual exam rooms."
+      },
+      "cost": "paid",
+      "levels": [
+        "all"
+      ],
+      "tags": [
+        "Vietnam",
+        "HSK",
+        "AI"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "tiengtrung-com",
+      "name": "Tiengtrung.com",
+      "nameEn": null,
+      "url": "https://tiengtrung.com/",
+      "domain": "tiengtrung.com",
+      "category": "regional-vn",
+      "summary": {
+        "zh": "越南河内与胡志明市知名汉语培训机构与越南语中文自学教材门户。",
+        "en": "Prominent Vietnamese Chinese-language school and self-study portal across Hanoi and Ho Chi Minh City."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Vietnam",
+        "Courses"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "tiengtrung-vn",
+      "name": "Tiengtrung.vn",
+      "nameEn": null,
+      "url": "https://tiengtrung.vn/",
+      "domain": "tiengtrung.vn",
+      "category": "regional-vn",
+      "summary": {
+        "zh": "越南高学员规模汉语培训中心，覆盖零基础交际、商务中文与 HSK 辅导。",
+        "en": "High-enrollment Hanoi Mandarin training center covering communication, business Chinese and HSK prep."
+      },
+      "cost": "paid",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Vietnam",
+        "School"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "tiengtrunghoaviet",
+      "name": "越汉语言中心",
+      "nameEn": "Hoa Viet Chinese Center",
+      "url": "https://tiengtrunghoaviet.edu.vn/",
+      "domain": "tiengtrunghoaviet.edu.vn",
+      "category": "regional-vn",
+      "summary": {
+        "zh": "越南 HSK 辅导、日常会话、免费语法文章与来华留学咨询中心。",
+        "en": "Vietnamese Mandarin institute offering HSK coaching, conversational lessons and free Vietnamese study guides."
+      },
+      "cost": "freemium",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Vietnam",
+        "HSK"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "tiengtrungnguyenkhoi",
+      "name": "阮科伊汉语中心",
+      "nameEn": "Nguyen Khoi Chinese Center",
+      "url": "https://tiengtrungnguyenkhoi.vn/",
+      "domain": "tiengtrungnguyenkhoi.vn",
+      "category": "regional-vn",
+      "summary": {
+        "zh": "越南知名汉语培训机构，专注 HSK / HSKK 备考与实用听说课程。",
+        "en": "Established Vietnamese Mandarin center focusing on HSK/HSKK exam readiness and spoken Chinese."
+      },
+      "cost": "paid",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Vietnam",
+        "HSK"
+      ],
+      "liveFeed": false,
+      "featured": false
+    },
+    {
+      "id": "mcbooks-vn",
+      "name": "MCBooks 越南版汉语教程",
+      "nameEn": "MCBooks Chinese Textbooks (VN)",
+      "url": "https://mcbooks.vn/san-pham/giao-trinh-han-ngu-1-phien-ban-moi-2025/",
+      "domain": "mcbooks.vn",
+      "category": "regional-vn",
+      "summary": {
+        "zh": "越南畅销正版《汉语教程》新版越南语注释教材与配套音频 App。",
+        "en": "Official Vietnamese-edition Boya/Hanyu Jiaocheng Chinese textbook publisher with companion audio app."
+      },
+      "cost": "paid",
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "tags": [
+        "Vietnam",
+        "Textbooks"
+      ],
+      "liveFeed": false,
+      "featured": false
+    }
+  ]
+}
